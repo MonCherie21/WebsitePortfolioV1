@@ -1,0 +1,185 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+     font-family: "Science Gothic", sans-serif;
+    background-color: #F5FBFF;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+:root { --nav-height: 64px; }
+
+
+.site-nav {
+  position: fixed;
+  inset: 0 0 auto 0;      
+  height: var(--nav-height);
+  display: flex;
+  align-items: center;
+  z-index: 1000;
+  background: transparent;              
+  color: inherit;
+  transition: background-color .25s ease, backdrop-filter .25s ease, box-shadow .25s ease;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+
+
+main { padding-top: var(--nav-height); }
+
+
+.site-nav.scrolled {
+  background: rgba(255,255,255,0.55);    
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+
+
+.my-portfolio{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav a{
+    text-decoration: none;
+    color: #1F2933;
+    font-weight: 500;
+}
+
+
+.home-wrapper{
+gap: 2rem;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 75px;
+} 
+
+.home{
+
+padding-top: 15px;
+}
+
+.home img:hover{
+transform: scale(1.2);
+}
+
+.home img{
+height: 300px;
+border-radius:10%;
+border:solid;
+}
+
+.card{
+    border: solid;
+
+}
+
+.about{
+    background-color: #A5D8FF;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.about-wrapper{
+justify-content: center;
+align-items: center;
+display: flex;
+    
+}
+
+.about-text{
+padding: 20px;
+text-align: start;
+    
+}
+
+
+.about-text h1{
+    font: 25px;
+}
+
+.project{
+    background-color: #F5FBFF;
+    gap: 50px;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+.project-wrapper{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+  margin: 5px;
+  border: 1px solid #ccc;
+  width: 180px;
+}
+
+.card:hover {
+  border: 2px solid #777;
+  transform: scale(1.2);
+}
+
+
+
+
+
+
+
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 1.5rem 0;
+  text-align: center;
+}
+.footer .container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+    justify-content: space-between;
+  align-items: center;
+}
+
+.footer-wrapper{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+}
+.footer a {
+  color: #9cf;
+  text-decoration: none;
+}
+.footer a:hover {
+  text-decoration: underline;
+}
+
+html, body { height: 100%; }
+body { display: flex; flex-direction: column; }
+main { flex: 1; } 
